@@ -1,0 +1,401 @@
+IntakeID,DateKey,Decision,DecidedBy,DecidedDate,Reason
+IN-001,20260930,Keep in warehouse,L. Grant,2026-09-30,"Good condition, reusable"
+IN-002,20260929,Return to merchant,L. Grant,2026-09-29,Superseded part (RA-4902)
+IN-003,20260911,Keep in warehouse,L. Grant,2026-09-11,"Good condition, reusable"
+IN-004,20260826,Keep in warehouse,L. Grant,2026-08-26,Resalable return
+IN-005,20261026,Keep in warehouse,L. Grant,2026-10-26,"Good condition, reusable"
+IN-006,20260827,Return to merchant,L. Grant,2026-08-27,Wrong part ordered (RA-3839)
+IN-007,20260911,,,,
+IN-008,20260822,Keep in warehouse,L. Grant,2026-08-22,Excess stock
+IN-009,20260918,,,,
+IN-010,20261113,Return to merchant,L. Grant,2026-11-13,Superseded part (RA-6429)
+IN-011,20261024,Keep in warehouse,L. Grant,2026-10-24,Excess stock
+IN-012,20261101,Keep in warehouse,L. Grant,2026-11-01,Wrong part ordered
+IN-013,20261108,Return to merchant,L. Grant,2026-11-08,"Good condition, reusable (RA-1547)"
+IN-014,20260921,Keep in warehouse,L. Grant,2026-09-21,Resalable return
+IN-015,20260908,Keep in warehouse,L. Grant,2026-09-08,Superseded part
+IN-016,20261031,Keep in warehouse,L. Grant,2026-10-31,Superseded part
+IN-017,20261013,Keep in warehouse,L. Grant,2026-10-13,Superseded part
+IN-018,20261022,Return to merchant,L. Grant,2026-10-22,Wrong part ordered (RA-5825)
+IN-019,20260905,Return to merchant,L. Grant,2026-09-05,Wrong part ordered (RA-7991)
+IN-020,20260914,,,,
+IN-021,20260824,Return to merchant,L. Grant,2026-08-24,"Good condition, reusable (RA-9820)"
+IN-022,20261012,Return to merchant,L. Grant,2026-10-12,Excess stock (RA-3069)
+IN-023,20261001,Return to merchant,L. Grant,2026-10-01,"Good condition, reusable (RA-5427)"
+IN-024,20260911,,,,
+IN-025,20261017,Return to merchant,L. Grant,2026-10-17,Duplicate delivery (RA-6461)
+IN-026,20260824,Return to merchant,L. Grant,2026-08-24,"Good condition, reusable (RA-3193)"
+IN-027,20260827,Return to merchant,L. Grant,2026-08-27,Wrong part ordered (RA-4976)
+IN-028,20261005,Return to merchant,L. Grant,2026-10-05,Wrong part ordered (RA-2232)
+IN-029,20260831,Keep in warehouse,L. Grant,2026-08-31,Resalable return
+IN-030,20260830,Keep in warehouse,L. Grant,2026-08-30,Excess stock
+IN-031,20261004,Return to merchant,L. Grant,2026-10-04,Wrong part ordered (RA-5394)
+IN-032,20261108,Keep in warehouse,L. Grant,2026-11-08,Wrong part ordered
+IN-033,20261102,Return to merchant,L. Grant,2026-11-02,Resalable return (RA-2602)
+IN-034,20260918,Keep in warehouse,L. Grant,2026-09-18,Duplicate delivery
+IN-035,20261109,Keep in warehouse,L. Grant,2026-11-09,Wrong part ordered
+IN-036,20260826,,,,
+IN-037,20260920,Keep in warehouse,L. Grant,2026-09-20,Duplicate delivery
+IN-038,20261109,,,,
+IN-039,20260924,Keep in warehouse,L. Grant,2026-09-24,Duplicate delivery
+IN-040,20261005,Keep in warehouse,L. Grant,2026-10-05,Superseded part
+IN-041,20260902,Keep in warehouse,L. Grant,2026-09-02,"Good condition, reusable"
+IN-042,20260918,Keep in warehouse,L. Grant,2026-09-18,Damaged beyond repair
+IN-043,20261001,,,,
+IN-044,20261003,Keep in warehouse,L. Grant,2026-10-03,Duplicate delivery
+IN-045,20260910,Return to merchant,L. Grant,2026-09-10,Excess stock (RA-1073)
+IN-046,20260923,Keep in warehouse,L. Grant,2026-09-23,Damaged beyond repair
+IN-047,20261024,Return to merchant,L. Grant,2026-10-24,"Good condition, reusable (RA-6167)"
+IN-048,20260820,Return to merchant,L. Grant,2026-08-20,Excess stock (RA-4130)
+IN-049,20261019,Keep in warehouse,L. Grant,2026-10-19,Excess stock
+IN-050,20261019,Keep in warehouse,L. Grant,2026-10-19,Superseded part
+IN-051,20260905,Keep in warehouse,L. Grant,2026-09-05,"Good condition, reusable"
+IN-052,20260908,,,,
+IN-053,20261006,Keep in warehouse,L. Grant,2026-10-06,Wrong part ordered
+IN-054,20261024,,,,
+IN-055,20261030,Keep in warehouse,L. Grant,2026-10-30,Wrong part ordered
+IN-056,20260825,Keep in warehouse,L. Grant,2026-08-25,Resalable return
+IN-057,20261102,Return to merchant,L. Grant,2026-11-02,Resalable return (RA-8552)
+IN-058,20261012,Keep in warehouse,L. Grant,2026-10-12,Duplicate delivery
+IN-059,20261110,Keep in warehouse,L. Grant,2026-11-10,"Good condition, reusable"
+IN-060,20260929,Keep in warehouse,L. Grant,2026-09-29,Superseded part
+IN-061,20260828,,,,
+IN-062,20260825,Return to merchant,L. Grant,2026-08-25,Resalable return (RA-4870)
+IN-063,20260909,Return to merchant,L. Grant,2026-09-09,Damaged beyond repair (RA-6264)
+IN-064,20261024,Return to merchant,L. Grant,2026-10-24,Superseded part (RA-2793)
+IN-065,20261015,Keep in warehouse,L. Grant,2026-10-15,Excess stock
+IN-066,20260902,Keep in warehouse,L. Grant,2026-09-02,Duplicate delivery
+IN-067,20261007,Keep in warehouse,L. Grant,2026-10-07,Duplicate delivery
+IN-068,20260913,Keep in warehouse,L. Grant,2026-09-13,Resalable return
+IN-069,20260917,Keep in warehouse,L. Grant,2026-09-17,Wrong part ordered
+IN-070,20260925,Return to merchant,L. Grant,2026-09-25,Resalable return (RA-8045)
+IN-071,20260903,Keep in warehouse,L. Grant,2026-09-03,Superseded part
+IN-072,20261010,Keep in warehouse,L. Grant,2026-10-10,Wrong part ordered
+IN-073,20260929,Keep in warehouse,L. Grant,2026-09-29,Resalable return
+IN-074,20261026,Keep in warehouse,L. Grant,2026-10-26,"Good condition, reusable"
+IN-075,20261020,,,,
+IN-076,20260909,Keep in warehouse,L. Grant,2026-09-09,Resalable return
+IN-077,20261109,Return to merchant,L. Grant,2026-11-09,Damaged beyond repair (RA-9639)
+IN-078,20260829,Keep in warehouse,L. Grant,2026-08-29,Damaged beyond repair
+IN-079,20260822,Keep in warehouse,L. Grant,2026-08-22,"Good condition, reusable"
+IN-080,20260914,Keep in warehouse,L. Grant,2026-09-14,Superseded part
+IN-081,20260929,Keep in warehouse,L. Grant,2026-09-29,Superseded part
+IN-082,20261005,Keep in warehouse,L. Grant,2026-10-05,Resalable return
+IN-083,20260826,Keep in warehouse,L. Grant,2026-08-26,Wrong part ordered
+IN-084,20260922,Keep in warehouse,L. Grant,2026-09-22,Wrong part ordered
+IN-085,20261111,Keep in warehouse,L. Grant,2026-11-11,Superseded part
+IN-086,20260901,Return to merchant,L. Grant,2026-09-01,"Good condition, reusable (RA-7115)"
+IN-087,20261005,,,,
+IN-088,20260817,Keep in warehouse,L. Grant,2026-08-17,Resalable return
+IN-089,20260914,Keep in warehouse,L. Grant,2026-09-14,Superseded part
+IN-090,20261005,Keep in warehouse,L. Grant,2026-10-05,Excess stock
+IN-091,20260928,Keep in warehouse,L. Grant,2026-09-28,Damaged beyond repair
+IN-092,20261009,Return to merchant,L. Grant,2026-10-09,Duplicate delivery (RA-3752)
+IN-093,20260818,Return to merchant,L. Grant,2026-08-18,Duplicate delivery (RA-3819)
+IN-094,20260917,Keep in warehouse,L. Grant,2026-09-17,Resalable return
+IN-095,20261008,Return to merchant,L. Grant,2026-10-08,Damaged beyond repair (RA-1208)
+IN-096,20261029,,,,
+IN-097,20261005,Return to merchant,L. Grant,2026-10-05,Wrong part ordered (RA-5025)
+IN-098,20261113,Return to merchant,L. Grant,2026-11-13,"Good condition, reusable (RA-3867)"
+IN-099,20261108,Keep in warehouse,L. Grant,2026-11-08,Excess stock
+IN-100,20260916,Keep in warehouse,L. Grant,2026-09-16,Duplicate delivery
+IN-101,20261107,Keep in warehouse,L. Grant,2026-11-07,Damaged beyond repair
+IN-102,20260903,Keep in warehouse,L. Grant,2026-09-03,Duplicate delivery
+IN-103,20260905,Keep in warehouse,L. Grant,2026-09-05,Superseded part
+IN-104,20261017,Return to merchant,L. Grant,2026-10-17,Superseded part (RA-1862)
+IN-105,20261027,Return to merchant,L. Grant,2026-10-27,Duplicate delivery (RA-4181)
+IN-106,20261113,Keep in warehouse,L. Grant,2026-11-13,Superseded part
+IN-107,20261020,Keep in warehouse,L. Grant,2026-10-20,Excess stock
+IN-108,20261018,Return to merchant,L. Grant,2026-10-18,Excess stock (RA-1817)
+IN-109,20260911,Return to merchant,L. Grant,2026-09-11,Resalable return (RA-4598)
+IN-110,20260928,Keep in warehouse,L. Grant,2026-09-28,Wrong part ordered
+IN-111,20260818,Keep in warehouse,L. Grant,2026-08-18,Wrong part ordered
+IN-112,20260912,Keep in warehouse,L. Grant,2026-09-12,Duplicate delivery
+IN-113,20261013,,,,
+IN-114,20260819,Return to merchant,L. Grant,2026-08-19,Duplicate delivery (RA-1094)
+IN-115,20261024,Keep in warehouse,L. Grant,2026-10-24,Excess stock
+IN-116,20261110,Return to merchant,L. Grant,2026-11-10,Duplicate delivery (RA-8960)
+IN-117,20261105,Keep in warehouse,L. Grant,2026-11-05,Duplicate delivery
+IN-118,20261008,Keep in warehouse,L. Grant,2026-10-08,Damaged beyond repair
+IN-119,20260828,Return to merchant,L. Grant,2026-08-28,Superseded part (RA-1899)
+IN-120,20261113,Keep in warehouse,L. Grant,2026-11-13,Superseded part
+IN-121,20260818,,,,
+IN-122,20261031,Keep in warehouse,L. Grant,2026-10-31,Resalable return
+IN-123,20261012,Return to merchant,L. Grant,2026-10-12,Excess stock (RA-1241)
+IN-124,20261108,Keep in warehouse,L. Grant,2026-11-08,Duplicate delivery
+IN-125,20260821,Keep in warehouse,L. Grant,2026-08-21,Duplicate delivery
+IN-126,20260822,,,,
+IN-127,20261105,Return to merchant,L. Grant,2026-11-05,Wrong part ordered (RA-4652)
+IN-128,20261010,Keep in warehouse,L. Grant,2026-10-10,Superseded part
+IN-129,20260826,Return to merchant,L. Grant,2026-08-26,Duplicate delivery (RA-2878)
+IN-130,20261102,,,,
+IN-131,20260911,Return to merchant,L. Grant,2026-09-11,"Good condition, reusable (RA-5638)"
+IN-132,20260930,Return to merchant,L. Grant,2026-09-30,"Good condition, reusable (RA-3248)"
+IN-133,20260923,Return to merchant,L. Grant,2026-09-23,Excess stock (RA-7374)
+IN-134,20261113,Keep in warehouse,L. Grant,2026-11-13,"Good condition, reusable"
+IN-135,20260926,,,,
+IN-136,20260819,Return to merchant,L. Grant,2026-08-19,Wrong part ordered (RA-8600)
+IN-137,20260915,Keep in warehouse,L. Grant,2026-09-15,Resalable return
+IN-138,20261008,Keep in warehouse,L. Grant,2026-10-08,Superseded part
+IN-139,20260915,,,,
+IN-140,20261010,Return to merchant,L. Grant,2026-10-10,Superseded part (RA-5112)
+IN-141,20261104,Keep in warehouse,L. Grant,2026-11-04,Resalable return
+IN-142,20260914,Return to merchant,L. Grant,2026-09-14,"Good condition, reusable (RA-8021)"
+IN-143,20260831,Return to merchant,L. Grant,2026-08-31,"Good condition, reusable (RA-6573)"
+IN-144,20261102,,,,
+IN-145,20261001,Keep in warehouse,L. Grant,2026-10-01,Excess stock
+IN-146,20260922,Return to merchant,L. Grant,2026-09-22,Resalable return (RA-4093)
+IN-147,20260928,Keep in warehouse,L. Grant,2026-09-28,Wrong part ordered
+IN-148,20260930,,,,
+IN-149,20260926,Keep in warehouse,L. Grant,2026-09-26,Wrong part ordered
+IN-150,20261019,Keep in warehouse,L. Grant,2026-10-19,Superseded part
+IN-151,20261014,Keep in warehouse,L. Grant,2026-10-14,Duplicate delivery
+IN-152,20261011,Keep in warehouse,L. Grant,2026-10-11,"Good condition, reusable"
+IN-153,20261028,Keep in warehouse,L. Grant,2026-10-28,Superseded part
+IN-154,20260916,Keep in warehouse,L. Grant,2026-09-16,Duplicate delivery
+IN-155,20261113,Keep in warehouse,L. Grant,2026-11-13,Resalable return
+IN-156,20261007,Return to merchant,L. Grant,2026-10-07,Wrong part ordered (RA-6880)
+IN-157,20261022,Return to merchant,L. Grant,2026-10-22,Resalable return (RA-7057)
+IN-158,20261003,Return to merchant,L. Grant,2026-10-03,Superseded part (RA-3241)
+IN-159,20261022,Keep in warehouse,L. Grant,2026-10-22,Excess stock
+IN-160,20261102,Keep in warehouse,L. Grant,2026-11-02,Wrong part ordered
+IN-161,20260905,Keep in warehouse,L. Grant,2026-09-05,Damaged beyond repair
+IN-162,20260918,Return to merchant,L. Grant,2026-09-18,Damaged beyond repair (RA-1198)
+IN-163,20261112,Return to merchant,L. Grant,2026-11-12,Resalable return (RA-6552)
+IN-164,20261022,Keep in warehouse,L. Grant,2026-10-22,"Good condition, reusable"
+IN-165,20260907,Keep in warehouse,L. Grant,2026-09-07,Duplicate delivery
+IN-166,20260923,Return to merchant,L. Grant,2026-09-23,Wrong part ordered (RA-2497)
+IN-167,20261105,Keep in warehouse,L. Grant,2026-11-05,Wrong part ordered
+IN-168,20260910,Keep in warehouse,L. Grant,2026-09-10,Resalable return
+IN-169,20261021,,,,
+IN-170,20260907,Return to merchant,L. Grant,2026-09-07,Superseded part (RA-4610)
+IN-171,20260902,Keep in warehouse,L. Grant,2026-09-02,"Good condition, reusable"
+IN-172,20261014,Keep in warehouse,L. Grant,2026-10-14,"Good condition, reusable"
+IN-173,20260902,Keep in warehouse,L. Grant,2026-09-02,Damaged beyond repair
+IN-174,20261021,Keep in warehouse,L. Grant,2026-10-21,"Good condition, reusable"
+IN-175,20261109,Keep in warehouse,L. Grant,2026-11-09,Resalable return
+IN-176,20260827,Keep in warehouse,L. Grant,2026-08-27,Duplicate delivery
+IN-177,20260928,,,,
+IN-178,20260829,Return to merchant,L. Grant,2026-08-29,Resalable return (RA-8395)
+IN-179,20261101,Return to merchant,L. Grant,2026-11-01,"Good condition, reusable (RA-7809)"
+IN-180,20261005,Keep in warehouse,L. Grant,2026-10-05,Superseded part
+IN-181,20261019,Keep in warehouse,L. Grant,2026-10-19,Duplicate delivery
+IN-182,20261113,Return to merchant,L. Grant,2026-11-13,Resalable return (RA-2100)
+IN-183,20261031,Keep in warehouse,L. Grant,2026-10-31,Damaged beyond repair
+IN-184,20260924,,,,
+IN-185,20261013,Keep in warehouse,L. Grant,2026-10-13,Damaged beyond repair
+IN-186,20261019,Keep in warehouse,L. Grant,2026-10-19,Excess stock
+IN-187,20260923,,,,
+IN-188,20261113,Keep in warehouse,L. Grant,2026-11-13,Wrong part ordered
+IN-189,20260902,Keep in warehouse,L. Grant,2026-09-02,Excess stock
+IN-190,20261029,Return to merchant,L. Grant,2026-10-29,"Good condition, reusable (RA-1671)"
+IN-191,20261109,Keep in warehouse,L. Grant,2026-11-09,Superseded part
+IN-192,20261015,Return to merchant,L. Grant,2026-10-15,Excess stock (RA-5752)
+IN-193,20260917,Return to merchant,L. Grant,2026-09-17,Duplicate delivery (RA-8018)
+IN-194,20260828,,,,
+IN-195,20261021,Return to merchant,L. Grant,2026-10-21,Damaged beyond repair (RA-5062)
+IN-196,20260908,Keep in warehouse,L. Grant,2026-09-08,Resalable return
+IN-197,20260917,Keep in warehouse,L. Grant,2026-09-17,Excess stock
+IN-198,20260829,Keep in warehouse,L. Grant,2026-08-29,Duplicate delivery
+IN-199,20261103,Keep in warehouse,L. Grant,2026-11-03,Superseded part
+IN-200,20261012,Keep in warehouse,L. Grant,2026-10-12,Superseded part
+IN-201,20261109,Return to merchant,L. Grant,2026-11-09,Resalable return (RA-3222)
+IN-202,20260919,Keep in warehouse,L. Grant,2026-09-19,Duplicate delivery
+IN-203,20260924,Keep in warehouse,L. Grant,2026-09-24,Duplicate delivery
+IN-204,20261104,Return to merchant,L. Grant,2026-11-04,"Good condition, reusable (RA-2331)"
+IN-205,20261014,Keep in warehouse,L. Grant,2026-10-14,Resalable return
+IN-206,20261101,Keep in warehouse,L. Grant,2026-11-01,Resalable return
+IN-207,20260920,Keep in warehouse,L. Grant,2026-09-20,Resalable return
+IN-208,20261002,Return to merchant,L. Grant,2026-10-02,Resalable return (RA-1764)
+IN-209,20261019,Keep in warehouse,L. Grant,2026-10-19,Wrong part ordered
+IN-210,20260830,Keep in warehouse,L. Grant,2026-08-30,"Good condition, reusable"
+IN-211,20260912,Keep in warehouse,L. Grant,2026-09-12,Damaged beyond repair
+IN-212,20260915,Keep in warehouse,L. Grant,2026-09-15,Superseded part
+IN-213,20260920,Return to merchant,L. Grant,2026-09-20,Duplicate delivery (RA-7550)
+IN-214,20260828,,,,
+IN-215,20260915,Return to merchant,L. Grant,2026-09-15,Damaged beyond repair (RA-6286)
+IN-216,20261011,Return to merchant,L. Grant,2026-10-11,Damaged beyond repair (RA-5959)
+IN-217,20261108,Keep in warehouse,L. Grant,2026-11-08,Superseded part
+IN-218,20261107,,,,
+IN-219,20260826,Keep in warehouse,L. Grant,2026-08-26,Damaged beyond repair
+IN-220,20260831,Return to merchant,L. Grant,2026-08-31,Superseded part (RA-2273)
+IN-221,20260826,Keep in warehouse,L. Grant,2026-08-26,Damaged beyond repair
+IN-222,20260903,Return to merchant,L. Grant,2026-09-03,Duplicate delivery (RA-7402)
+IN-223,20260910,Keep in warehouse,L. Grant,2026-09-10,Excess stock
+IN-224,20260911,Return to merchant,L. Grant,2026-09-11,Superseded part (RA-3668)
+IN-225,20260927,Keep in warehouse,L. Grant,2026-09-27,Excess stock
+IN-226,20260903,Keep in warehouse,L. Grant,2026-09-03,Resalable return
+IN-227,20260930,Keep in warehouse,L. Grant,2026-09-30,Superseded part
+IN-228,20261019,Keep in warehouse,L. Grant,2026-10-19,Excess stock
+IN-229,20260827,Keep in warehouse,L. Grant,2026-08-27,Superseded part
+IN-230,20260916,Keep in warehouse,L. Grant,2026-09-16,Duplicate delivery
+IN-231,20260910,,,,
+IN-232,20261020,Keep in warehouse,L. Grant,2026-10-20,"Good condition, reusable"
+IN-233,20260908,Return to merchant,L. Grant,2026-09-08,Wrong part ordered (RA-4823)
+IN-234,20261105,Keep in warehouse,L. Grant,2026-11-05,Damaged beyond repair
+IN-235,20260827,Return to merchant,L. Grant,2026-08-27,Resalable return (RA-7928)
+IN-236,20260827,Return to merchant,L. Grant,2026-08-27,Resalable return (RA-5299)
+IN-237,20260921,Keep in warehouse,L. Grant,2026-09-21,"Good condition, reusable"
+IN-238,20260831,Keep in warehouse,L. Grant,2026-08-31,Damaged beyond repair
+IN-239,20260921,Keep in warehouse,L. Grant,2026-09-21,Damaged beyond repair
+IN-240,20260923,Return to merchant,L. Grant,2026-09-23,Excess stock (RA-4889)
+IN-241,20260829,Return to merchant,L. Grant,2026-08-29,Damaged beyond repair (RA-1315)
+IN-242,20261030,,,,
+IN-243,20260928,Keep in warehouse,L. Grant,2026-09-28,Resalable return
+IN-244,20260914,Return to merchant,L. Grant,2026-09-14,Excess stock (RA-7232)
+IN-245,20260913,Keep in warehouse,L. Grant,2026-09-13,Resalable return
+IN-246,20261105,Keep in warehouse,L. Grant,2026-11-05,Duplicate delivery
+IN-247,20260921,Keep in warehouse,L. Grant,2026-09-21,"Good condition, reusable"
+IN-248,20260903,Return to merchant,L. Grant,2026-09-03,Wrong part ordered (RA-5449)
+IN-249,20260929,Keep in warehouse,L. Grant,2026-09-29,Damaged beyond repair
+IN-250,20261113,Return to merchant,L. Grant,2026-11-13,Superseded part (RA-5019)
+IN-251,20261031,Return to merchant,L. Grant,2026-10-31,Wrong part ordered (RA-2234)
+IN-252,20261018,Keep in warehouse,L. Grant,2026-10-18,Excess stock
+IN-253,20260928,Keep in warehouse,L. Grant,2026-09-28,Superseded part
+IN-254,20261030,Return to merchant,L. Grant,2026-10-30,Damaged beyond repair (RA-7175)
+IN-255,20260828,Return to merchant,L. Grant,2026-08-28,Damaged beyond repair (RA-4633)
+IN-256,20261007,Keep in warehouse,L. Grant,2026-10-07,Damaged beyond repair
+IN-257,20260926,Keep in warehouse,L. Grant,2026-09-26,Superseded part
+IN-258,20261019,Return to merchant,L. Grant,2026-10-19,Excess stock (RA-7219)
+IN-259,20260922,Keep in warehouse,L. Grant,2026-09-22,Superseded part
+IN-260,20260915,Keep in warehouse,L. Grant,2026-09-15,Damaged beyond repair
+IN-261,20260816,,,,
+IN-262,20260822,Return to merchant,L. Grant,2026-08-22,Excess stock (RA-6383)
+IN-263,20261013,,,,
+IN-264,20260906,Return to merchant,L. Grant,2026-09-06,Excess stock (RA-2874)
+IN-265,20261008,Keep in warehouse,L. Grant,2026-10-08,Wrong part ordered
+IN-266,20260912,Keep in warehouse,L. Grant,2026-09-12,Excess stock
+IN-267,20261103,Keep in warehouse,L. Grant,2026-11-03,Wrong part ordered
+IN-268,20261025,,,,
+IN-269,20260822,Keep in warehouse,L. Grant,2026-08-22,Resalable return
+IN-270,20260922,Keep in warehouse,L. Grant,2026-09-22,Superseded part
+IN-271,20260828,,,,
+IN-272,20261113,Keep in warehouse,L. Grant,2026-11-13,Resalable return
+IN-273,20260821,Keep in warehouse,L. Grant,2026-08-21,Resalable return
+IN-274,20261002,Keep in warehouse,L. Grant,2026-10-02,Superseded part
+IN-275,20260928,Keep in warehouse,L. Grant,2026-09-28,Superseded part
+IN-276,20261012,Keep in warehouse,L. Grant,2026-10-12,Excess stock
+IN-277,20260919,Keep in warehouse,L. Grant,2026-09-19,Duplicate delivery
+IN-278,20261112,,,,
+IN-279,20261104,Keep in warehouse,L. Grant,2026-11-04,"Good condition, reusable"
+IN-280,20260821,Return to merchant,L. Grant,2026-08-21,Damaged beyond repair (RA-8650)
+IN-281,20260902,Keep in warehouse,L. Grant,2026-09-02,Excess stock
+IN-282,20260905,Keep in warehouse,L. Grant,2026-09-05,Duplicate delivery
+IN-283,20260901,Return to merchant,L. Grant,2026-09-01,Excess stock (RA-7305)
+IN-284,20260830,Return to merchant,L. Grant,2026-08-30,Superseded part (RA-8737)
+IN-285,20261105,Keep in warehouse,L. Grant,2026-11-05,Excess stock
+IN-286,20260903,Keep in warehouse,L. Grant,2026-09-03,Wrong part ordered
+IN-287,20260824,Return to merchant,L. Grant,2026-08-24,Resalable return (RA-2966)
+IN-288,20261031,Keep in warehouse,L. Grant,2026-10-31,Superseded part
+IN-289,20260910,Return to merchant,L. Grant,2026-09-10,Wrong part ordered (RA-5334)
+IN-290,20260825,Keep in warehouse,L. Grant,2026-08-25,"Good condition, reusable"
+IN-291,20260820,Return to merchant,L. Grant,2026-08-20,Damaged beyond repair (RA-4012)
+IN-292,20260926,Keep in warehouse,L. Grant,2026-09-26,Resalable return
+IN-293,20261011,Keep in warehouse,L. Grant,2026-10-11,Excess stock
+IN-294,20261103,,,,
+IN-295,20260924,,,,
+IN-296,20260901,Return to merchant,L. Grant,2026-09-01,Damaged beyond repair (RA-3336)
+IN-297,20260902,Keep in warehouse,L. Grant,2026-09-02,"Good condition, reusable"
+IN-298,20260820,Keep in warehouse,L. Grant,2026-08-20,Excess stock
+IN-299,20260905,Keep in warehouse,L. Grant,2026-09-05,Wrong part ordered
+IN-300,20261025,Keep in warehouse,L. Grant,2026-10-25,Excess stock
+IN-301,20261016,Keep in warehouse,L. Grant,2026-10-16,Resalable return
+IN-302,20261007,Keep in warehouse,L. Grant,2026-10-07,Superseded part
+IN-303,20260923,Return to merchant,L. Grant,2026-09-23,Wrong part ordered (RA-7172)
+IN-304,20260825,Keep in warehouse,L. Grant,2026-08-25,Excess stock
+IN-305,20260904,,,,
+IN-306,20260906,Return to merchant,L. Grant,2026-09-06,Duplicate delivery (RA-6214)
+IN-307,20260921,,,,
+IN-308,20260915,Return to merchant,L. Grant,2026-09-15,"Good condition, reusable (RA-1688)"
+IN-309,20260817,Keep in warehouse,L. Grant,2026-08-17,Damaged beyond repair
+IN-310,20261112,Return to merchant,L. Grant,2026-11-12,Resalable return (RA-2296)
+IN-311,20261028,Keep in warehouse,L. Grant,2026-10-28,Duplicate delivery
+IN-312,20261012,Return to merchant,L. Grant,2026-10-12,"Good condition, reusable (RA-1266)"
+IN-313,20260827,Return to merchant,L. Grant,2026-08-27,Duplicate delivery (RA-5456)
+IN-314,20260830,Return to merchant,L. Grant,2026-08-30,Resalable return (RA-3406)
+IN-315,20260822,,,,
+IN-316,20261022,Return to merchant,L. Grant,2026-10-22,Duplicate delivery (RA-9165)
+IN-317,20260825,Keep in warehouse,L. Grant,2026-08-25,"Good condition, reusable"
+IN-318,20261028,Return to merchant,L. Grant,2026-10-28,Duplicate delivery (RA-3494)
+IN-319,20260821,Return to merchant,L. Grant,2026-08-21,Wrong part ordered (RA-8010)
+IN-320,20261112,,,,
+IN-321,20260901,Keep in warehouse,L. Grant,2026-09-01,Resalable return
+IN-322,20261023,Return to merchant,L. Grant,2026-10-23,Duplicate delivery (RA-5648)
+IN-323,20261023,Keep in warehouse,L. Grant,2026-10-23,"Good condition, reusable"
+IN-324,20261015,Keep in warehouse,L. Grant,2026-10-15,Superseded part
+IN-325,20260824,Keep in warehouse,L. Grant,2026-08-24,Damaged beyond repair
+IN-326,20261016,Return to merchant,L. Grant,2026-10-16,Damaged beyond repair (RA-1827)
+IN-327,20261009,Return to merchant,L. Grant,2026-10-09,Resalable return (RA-9592)
+IN-328,20260905,Keep in warehouse,L. Grant,2026-09-05,Duplicate delivery
+IN-329,20260901,Keep in warehouse,L. Grant,2026-09-01,Excess stock
+IN-330,20261011,Keep in warehouse,L. Grant,2026-10-11,Excess stock
+IN-331,20261113,Return to merchant,L. Grant,2026-11-13,Resalable return (RA-7687)
+IN-332,20260819,Keep in warehouse,L. Grant,2026-08-19,Duplicate delivery
+IN-333,20261009,Keep in warehouse,L. Grant,2026-10-09,Resalable return
+IN-334,20261005,Keep in warehouse,L. Grant,2026-10-05,Resalable return
+IN-335,20260922,Return to merchant,L. Grant,2026-09-22,Superseded part (RA-9981)
+IN-336,20260826,Keep in warehouse,L. Grant,2026-08-26,Superseded part
+IN-337,20261113,Keep in warehouse,L. Grant,2026-11-13,Superseded part
+IN-338,20260903,Return to merchant,L. Grant,2026-09-03,Resalable return (RA-8602)
+IN-339,20260819,Return to merchant,L. Grant,2026-08-19,Resalable return (RA-4068)
+IN-340,20261113,Keep in warehouse,L. Grant,2026-11-13,Duplicate delivery
+IN-341,20261103,,,,
+IN-342,20261019,,,,
+IN-343,20261101,Keep in warehouse,L. Grant,2026-11-01,Excess stock
+IN-344,20260909,Keep in warehouse,L. Grant,2026-09-09,Superseded part
+IN-345,20261029,Keep in warehouse,L. Grant,2026-10-29,Superseded part
+IN-346,20260916,Keep in warehouse,L. Grant,2026-09-16,Wrong part ordered
+IN-347,20260905,Keep in warehouse,L. Grant,2026-09-05,Wrong part ordered
+IN-348,20261021,Return to merchant,L. Grant,2026-10-21,Excess stock (RA-3535)
+IN-349,20260919,Return to merchant,L. Grant,2026-09-19,Excess stock (RA-1480)
+IN-350,20261012,,,,
+IN-351,20261027,,,,
+IN-352,20261008,Keep in warehouse,L. Grant,2026-10-08,Damaged beyond repair
+IN-353,20260917,Keep in warehouse,L. Grant,2026-09-17,Wrong part ordered
+IN-354,20261007,Return to merchant,L. Grant,2026-10-07,Damaged beyond repair (RA-2103)
+IN-355,20261002,Return to merchant,L. Grant,2026-10-02,Damaged beyond repair (RA-4716)
+IN-356,20261025,Return to merchant,L. Grant,2026-10-25,"Good condition, reusable (RA-2158)"
+IN-357,20261023,Keep in warehouse,L. Grant,2026-10-23,Excess stock
+IN-358,20261023,Keep in warehouse,L. Grant,2026-10-23,Resalable return
+IN-359,20261012,Keep in warehouse,L. Grant,2026-10-12,Damaged beyond repair
+IN-360,20261112,Return to merchant,L. Grant,2026-11-12,Wrong part ordered (RA-1543)
+IN-361,20260922,Keep in warehouse,L. Grant,2026-09-22,Duplicate delivery
+IN-362,20260914,Keep in warehouse,L. Grant,2026-09-14,Damaged beyond repair
+IN-363,20261010,Keep in warehouse,L. Grant,2026-10-10,Damaged beyond repair
+IN-364,20260908,Return to merchant,L. Grant,2026-09-08,Wrong part ordered (RA-5863)
+IN-365,20261017,Return to merchant,L. Grant,2026-10-17,Resalable return (RA-3479)
+IN-366,20261022,,,,
+IN-367,20261111,Keep in warehouse,L. Grant,2026-11-11,Superseded part
+IN-368,20261103,Keep in warehouse,L. Grant,2026-11-03,Duplicate delivery
+IN-369,20260921,Return to merchant,L. Grant,2026-09-21,Resalable return (RA-2676)
+IN-370,20261017,Keep in warehouse,L. Grant,2026-10-17,Resalable return
+IN-371,20261012,Return to merchant,L. Grant,2026-10-12,Wrong part ordered (RA-9932)
+IN-372,20261013,Return to merchant,L. Grant,2026-10-13,Excess stock (RA-7062)
+IN-373,20261019,Keep in warehouse,L. Grant,2026-10-19,Excess stock
+IN-374,20261030,,,,
+IN-375,20260909,Keep in warehouse,L. Grant,2026-09-09,Damaged beyond repair
+IN-376,20260911,Return to merchant,L. Grant,2026-09-11,Resalable return (RA-7692)
+IN-377,20260902,Keep in warehouse,L. Grant,2026-09-02,Duplicate delivery
+IN-378,20261012,Keep in warehouse,L. Grant,2026-10-12,Wrong part ordered
+IN-379,20260828,Return to merchant,L. Grant,2026-08-28,Damaged beyond repair (RA-5757)
+IN-380,20260921,Return to merchant,L. Grant,2026-09-21,"Good condition, reusable (RA-5061)"
+IN-381,20260822,Return to merchant,L. Grant,2026-08-22,Duplicate delivery (RA-5220)
+IN-382,20260911,,,,
+IN-383,20261008,Keep in warehouse,L. Grant,2026-10-08,Excess stock
+IN-384,20261113,Keep in warehouse,L. Grant,2026-11-13,Damaged beyond repair
+IN-385,20260831,Keep in warehouse,L. Grant,2026-08-31,Duplicate delivery
+IN-386,20260909,,,,
+IN-387,20260820,,,,
+IN-388,20260909,Keep in warehouse,L. Grant,2026-09-09,Damaged beyond repair
+IN-389,20261014,Keep in warehouse,L. Grant,2026-10-14,"Good condition, reusable"
+IN-390,20261024,,,,
+IN-391,20260829,Keep in warehouse,L. Grant,2026-08-29,Resalable return
+IN-392,20261102,Return to merchant,L. Grant,2026-11-02,Excess stock (RA-3402)
+IN-393,20260911,Keep in warehouse,L. Grant,2026-09-11,Resalable return
+IN-394,20260927,Return to merchant,L. Grant,2026-09-27,Resalable return (RA-2162)
+IN-395,20261012,Keep in warehouse,L. Grant,2026-10-12,Duplicate delivery
+IN-396,20261028,Keep in warehouse,L. Grant,2026-10-28,Excess stock
+IN-397,20261108,Keep in warehouse,L. Grant,2026-11-08,Wrong part ordered
+IN-398,20261025,Return to merchant,L. Grant,2026-10-25,"Good condition, reusable (RA-5506)"
+IN-399,20261003,Return to merchant,L. Grant,2026-10-03,Resalable return (RA-1001)
+IN-400,20261112,Return to merchant,L. Grant,2026-11-12,Duplicate delivery (RA-1420)

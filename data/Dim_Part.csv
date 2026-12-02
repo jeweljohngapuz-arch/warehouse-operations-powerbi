@@ -1,0 +1,124 @@
+PartKey,PartNumber,PartName,Category,UnitCost,UnitPrice,Supplier
+1,HV-001,Furnace Filter 16x25x1,HVAC,210.03,284.85,Summit Mechanical Supply
+2,HV-002,Furnace Filter 1/2HP,HVAC,89.69,124.21,NorthStar Supply
+3,HV-003,Thermostat Programmable 16x25x1,HVAC,221.39,348.26,NorthStar Supply
+4,HV-004,Thermostat Programmable 1/2HP,HVAC,195.1,264.94,NorthStar Supply
+5,HV-005,Air Handler Motor 16x25x1,HVAC,81.68,120.59,NorthStar Supply
+6,HV-006,Air Handler Motor 1/2HP,HVAC,186.18,284.67,CanWest Parts
+7,HV-007,Refrigerant R410A 16x25x1,HVAC,142.95,209.04,Summit Mechanical Supply
+8,HV-008,Refrigerant R410A 1/2HP,HVAC,261.88,353.96,Prairie Parts Co
+9,HV-009,Condenser Fan Motor 16x25x1,HVAC,227.93,327.09,Prairie Parts Co
+10,HV-010,Condenser Fan Motor 1/2HP,HVAC,80.67,124.3,NorthStar Supply
+11,HV-011,Igniter Kit 16x25x1,HVAC,43.29,59.49,Summit Mechanical Supply
+12,HV-012,Igniter Kit 1/2HP,HVAC,199.14,309.02,BlueLine Distributors
+13,HV-013,Blower Belt 16x25x1,HVAC,178.55,284.48,BlueLine Distributors
+14,HV-014,Blower Belt 1/2HP,HVAC,39.03,55.55,CanWest Parts
+15,HV-015,Duct Elbow 16x25x1,HVAC,285.06,410.6,Prairie Parts Co
+16,HV-016,Duct Elbow 1/2HP,HVAC,229.89,312.99,Prairie Parts Co
+17,HV-017,Vent Cap 16x25x1,HVAC,250.79,400.34,Prairie Parts Co
+18,HV-018,Vent Cap 1/2HP,HVAC,279.28,403.57,BlueLine Distributors
+19,HV-019,Heat Exchanger Gasket 16x25x1,HVAC,208.88,301.04,Summit Mechanical Supply
+20,HV-020,Heat Exchanger Gasket 1/2HP,HVAC,123.36,187.2,NorthStar Supply
+21,PL-001,Ball Valve Brass 1/2in,Plumbing,275.28,383.41,Prairie Parts Co
+22,PL-002,Ball Valve Brass 3/4in,Plumbing,76.04,109.87,CanWest Parts
+23,PL-003,Ball Valve Brass 1in,Plumbing,101.17,144.78,NorthStar Supply
+24,PL-004,Copper Pipe Type L 1/2in,Plumbing,105.38,143.11,Summit Mechanical Supply
+25,PL-005,Copper Pipe Type L 3/4in,Plumbing,182.32,249.15,CanWest Parts
+26,PL-006,Copper Pipe Type L 1in,Plumbing,394.74,563.95,BlueLine Distributors
+27,PL-007,Copper Elbow 90 1/2in,Plumbing,179.85,283.92,BlueLine Distributors
+28,PL-008,Copper Elbow 90 3/4in,Plumbing,66.86,92.59,CanWest Parts
+29,PL-009,Copper Elbow 90 1in,Plumbing,243.92,374.84,BlueLine Distributors
+30,PL-010,Copper Tee 1/2in,Plumbing,404.33,586.22,Prairie Parts Co
+31,PL-011,Copper Tee 3/4in,Plumbing,448.8,621.4,BlueLine Distributors
+32,PL-012,Copper Tee 1in,Plumbing,43.64,59.43,NorthStar Supply
+33,PL-013,Copper Coupling 1/2in,Plumbing,71.32,99.13,BlueLine Distributors
+34,PL-014,Copper Coupling 3/4in,Plumbing,269.59,389.88,CanWest Parts
+35,PL-015,Copper Coupling 1in,Plumbing,448.27,664.46,CanWest Parts
+36,PL-016,PVC Pipe Schedule 40 1/2in,Plumbing,387.77,524.6,NorthStar Supply
+37,PL-017,PVC Pipe Schedule 40 3/4in,Plumbing,307.72,456.73,Summit Mechanical Supply
+38,PL-018,PVC Pipe Schedule 40 1in,Plumbing,346.56,497.33,Summit Mechanical Supply
+39,PL-019,PVC Elbow 90 1/2in,Plumbing,197.34,288.79,Summit Mechanical Supply
+40,PL-020,PVC Elbow 90 3/4in,Plumbing,437.43,673.86,CanWest Parts
+41,PL-021,PVC Elbow 90 1in,Plumbing,410.94,644.2,Summit Mechanical Supply
+42,PL-022,ABS Pipe 1/2in,Plumbing,379.23,560.09,Prairie Parts Co
+43,PL-023,ABS Pipe 3/4in,Plumbing,71.32,109.88,CanWest Parts
+44,PL-024,ABS Pipe 1in,Plumbing,429.21,678.41,NorthStar Supply
+45,PL-025,PEX Tubing 1/2in,Plumbing,270.73,398.56,NorthStar Supply
+46,PL-026,PEX Tubing 3/4in,Plumbing,418.31,656.61,Summit Mechanical Supply
+47,PL-027,PEX Tubing 1in,Plumbing,110.04,155.18,CanWest Parts
+48,PL-028,Backflow Preventer 1/2in,Plumbing,426.29,584.62,BlueLine Distributors
+49,PL-029,Backflow Preventer 3/4in,Plumbing,367.76,586.39,CanWest Parts
+50,PL-030,Backflow Preventer 1in,Plumbing,345.33,477.28,BlueLine Distributors
+51,PL-031,Flush Valve Commercial 1/2in,Plumbing,426.24,593.02,CanWest Parts
+52,PL-032,Flush Valve Commercial 3/4in,Plumbing,392.98,572.09,Prairie Parts Co
+53,PL-033,Flush Valve Commercial 1in,Plumbing,418.22,643.56,Prairie Parts Co
+54,PL-034,P-Trap 1/2in,Plumbing,321.69,466.37,Summit Mechanical Supply
+55,PL-035,P-Trap 3/4in,Plumbing,198.83,294.15,NorthStar Supply
+56,PL-036,P-Trap 1in,Plumbing,113.81,155.47,NorthStar Supply
+57,PL-037,Pipe Hanger Strap 1/2in,Plumbing,265.97,374.36,Prairie Parts Co
+58,PL-038,Pipe Hanger Strap 3/4in,Plumbing,6.21,9.48,NorthStar Supply
+59,PL-039,Pipe Hanger Strap 1in,Plumbing,105.34,166.05,Summit Mechanical Supply
+60,PL-040,Gate Valve 1/2in,Plumbing,34.67,48.87,BlueLine Distributors
+61,PL-041,Gate Valve 3/4in,Plumbing,98.76,136.59,CanWest Parts
+62,PL-042,Gate Valve 1in,Plumbing,260.57,367.6,BlueLine Distributors
+63,PL-043,Pressure Reducing Valve 1/2in,Plumbing,363.95,508.66,NorthStar Supply
+64,PL-044,Pressure Reducing Valve 3/4in,Plumbing,297.57,428.08,BlueLine Distributors
+65,PL-045,Pressure Reducing Valve 1in,Plumbing,211.76,324.47,NorthStar Supply
+66,PL-046,Pipe Insulation 1/2in,Plumbing,30.09,46.1,NorthStar Supply
+67,PL-047,Pipe Insulation 3/4in,Plumbing,114.15,159.53,BlueLine Distributors
+68,PL-048,Pipe Insulation 1in,Plumbing,65.66,91.65,BlueLine Distributors
+69,PL-049,Floor Drain 1/2in,Plumbing,114.66,181.26,BlueLine Distributors
+70,PL-050,Floor Drain 3/4in,Plumbing,364.19,569.59,NorthStar Supply
+71,PL-051,Floor Drain 1in,Plumbing,25.61,40.97,NorthStar Supply
+72,PL-052,Cleanout Plug 1/2in,Plumbing,436.14,689.8,Prairie Parts Co
+73,PL-053,Cleanout Plug 3/4in,Plumbing,77.34,113.8,Prairie Parts Co
+74,PL-054,Cleanout Plug 1in,Plumbing,389.5,613.7,Prairie Parts Co
+75,PL-055,Dielectric Union 1/2in,Plumbing,172.4,275.21,Summit Mechanical Supply
+76,PL-056,Dielectric Union 3/4in,Plumbing,417.15,645.03,Summit Mechanical Supply
+77,PL-057,Dielectric Union 1in,Plumbing,192.08,305.28,CanWest Parts
+78,PL-058,Nipple Galvanized 1/2in,Plumbing,298.86,439.82,Prairie Parts Co
+79,PL-059,Nipple Galvanized 3/4in,Plumbing,135.63,215.95,CanWest Parts
+80,PL-060,Nipple Galvanized 1in,Plumbing,331.87,453.08,Summit Mechanical Supply
+81,EL-001,Circuit Breaker 20A,Electrical,11.77,17.61,CanWest Parts
+82,EL-002,Circuit Breaker 100pk,Electrical,129.04,191.34,NorthStar Supply
+83,EL-003,Wire Nuts 20A,Electrical,134.67,184.5,Prairie Parts Co
+84,EL-004,Wire Nuts 100pk,Electrical,13.32,18.21,Prairie Parts Co
+85,EL-005,Junction Box 20A,Electrical,58.91,93.4,CanWest Parts
+86,EL-006,Junction Box 100pk,Electrical,37.49,56.18,CanWest Parts
+87,EL-007,Conduit 20A,Electrical,15.15,22.94,CanWest Parts
+88,EL-008,Conduit 100pk,Electrical,75.1,118.93,Prairie Parts Co
+89,EL-009,LED Panel 20A,Electrical,95.08,135.83,Summit Mechanical Supply
+90,EL-010,LED Panel 100pk,Electrical,57.83,87.78,Summit Mechanical Supply
+91,EL-011,GFCI Outlet 20A,Electrical,66.18,104.71,NorthStar Supply
+92,EL-012,GFCI Outlet 100pk,Electrical,5.27,7.93,CanWest Parts
+93,FA-001,Hex Bolt M8x40 50pk,Fasteners,24.91,34.08,Prairie Parts Co
+94,FA-002,Hex Bolt #8 100pk,Fasteners,13.64,18.87,Summit Mechanical Supply
+95,FA-003,Drywall Screw M8x40 50pk,Fasteners,22.26,34.94,Summit Mechanical Supply
+96,FA-004,Drywall Screw #8 100pk,Fasteners,8.55,12.48,CanWest Parts
+97,FA-005,Anchor Kit M8x40 50pk,Fasteners,18.18,27.32,CanWest Parts
+98,FA-006,Anchor Kit #8 100pk,Fasteners,2.18,3.39,Summit Mechanical Supply
+99,FA-007,Lag Bolt M8x40 50pk,Fasteners,23.43,32.24,Prairie Parts Co
+100,FA-008,Lag Bolt #8 100pk,Fasteners,8.08,12.71,CanWest Parts
+101,FA-009,Nut M8x40 50pk,Fasteners,5.58,7.93,Prairie Parts Co
+102,FA-010,Nut #8 100pk,Fasteners,18.51,25.93,Summit Mechanical Supply
+103,FA-011,Washer Flat M8x40 50pk,Fasteners,13.62,19.24,NorthStar Supply
+104,FA-012,Washer Flat #8 100pk,Fasteners,4.12,6.0,Summit Mechanical Supply
+105,CO-001,Duct Tape Heavy Duty 1L,Consumables,4.63,6.64,Prairie Parts Co
+106,CO-002,Duct Tape Heavy Duty 120 Grit 10pk,Consumables,26.57,37.61,BlueLine Distributors
+107,CO-003,Silicone Sealant 1L,Consumables,23.41,34.11,NorthStar Supply
+108,CO-004,Silicone Sealant 120 Grit 10pk,Consumables,7.14,11.33,Prairie Parts Co
+109,CO-005,Pipe Dope 1L,Consumables,23.19,36.15,CanWest Parts
+110,CO-006,Pipe Dope 120 Grit 10pk,Consumables,23.44,34.16,NorthStar Supply
+111,CO-007,Flux Paste 1L,Consumables,14.41,22.69,NorthStar Supply
+112,CO-008,Flux Paste 120 Grit 10pk,Consumables,36.26,50.86,Prairie Parts Co
+113,TO-001,Pipe Wrench 14in,Tools,124.04,178.42,CanWest Parts
+114,TO-002,Pipe Wrench 3/8in,Tools,160.53,233.02,CanWest Parts
+115,TO-003,Multimeter Digital 14in,Tools,137.91,218.1,Prairie Parts Co
+116,TO-004,Multimeter Digital 3/8in,Tools,157.25,250.66,Prairie Parts Co
+117,TO-005,Torque Wrench 14in,Tools,160.08,217.1,Summit Mechanical Supply
+118,TO-006,Torque Wrench 3/8in,Tools,143.44,208.41,Prairie Parts Co
+119,TO-007,Drill Bit Set 14in,Tools,56.82,87.89,NorthStar Supply
+120,TO-008,Drill Bit Set 3/8in,Tools,76.27,103.7,BlueLine Distributors
+121,PL-013 ,Copper Coupling 1/2in,Plumbing,74.89,99.13,BlueLine Distributors
+122,PL-027 ,PEX Tubing 1in,Plumbing,115.54,155.18,CanWest Parts
+123,PL-042 ,Gate Valve 1in,Plumbing,273.6,367.6,BlueLine Distributors
